@@ -1,2 +1,2 @@
 # execTvsmart-diojava
-Exercicio do Curso back-end com Java da Dio, Uma classe TvSmart e seus metodos
+Exercise from DIO's Back-end with Java course: the TvSmart class and its methods
